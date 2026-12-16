@@ -1,3 +1,4 @@
+mkdir -p .github/workflows && cat << 'EOF' > .github/workflows/build-apk.yml
 name: Build Android APK
 
 on:
@@ -34,4 +35,5 @@ jobs:
         with:
           name: HCO-Matrix-Bangla-APK
           path: app/build/outputs/apk/debug/app-debug.apk
-          
+EOF
+git init && git add . && git commit -m "HCO Matrix Bangla AI" && git branch -M main && git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git && git push -u origin main
